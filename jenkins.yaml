@@ -1,0 +1,23 @@
+---
+
+- name: installing jenkins
+  hosts: Workernode-Ansible
+  become: true
+  tasks: 
+  -name: getting jekins link
+    becomeL true
+  shell: | sudo apt install jenkins
+
+  - name: system update
+    apt: 
+    update_cache: yes
+
+  - name: install jave
+    apt:
+      name: open jdk-21.jre
+      state: present
+
+  - name: install jenkins
+    apt:
+      name: jenkins
+      state: present 

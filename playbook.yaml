@@ -1,0 +1,16 @@
+---
+
+- name: myplaybook
+  hosts: Workernode-Ansible
+  become: true
+
+  tasks:
+    - name: creating folder
+      file:
+        path: /root/ansible-test
+        state: directory
+
+    - name: creating a file
+      file:
+        path: /root/ansible-test/ansible-file
+        state: touch
