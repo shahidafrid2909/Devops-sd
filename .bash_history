@@ -68,3 +68,17 @@ git remote add origin<https://github.com/shahidafrid2909/Devops.git>
 git remote add origin <https://github.com/shahidafrid2909/Devops.git>
 git remote add origin https://github.com/shahidafrid2909/Devops.git
 git push origin master
+git push origin  master
+git status
+ls
+git remote add origin https://github.com/shahidafrid2909/Devops.git
+git init
+git statis
+git status
+git --version
+git init
+git add .
+git commit -m "output"
+git log
+git remote add origin https://github.com/shahidafrid2909/Devops.git
+git push origin master
